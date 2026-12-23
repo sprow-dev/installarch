@@ -16,4 +16,3 @@ update mirrorlist with new on install
 virtualbox not installed by default
 no bluetooth support by default
 yt-dlp not installed
-replace google-chrome with firefox and hunspell-en_us (finally making the switch)
